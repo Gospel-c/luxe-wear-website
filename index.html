@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxeWear — Timeless elegance for the modern wardrobe. Discover curated fashion that blends quality craftsmanship with contemporary style.">
+  <title>LuxeWear — Timeless Elegance, Modern Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="LuxeWear Home">LuxeWear</a>
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Collection</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-label">Curated Fashion</p>
+        <h1 id="hero-heading" class="hero-heading">Timeless Elegance for the Modern Wardrobe</h1>
+        <p class="hero-sub">Quality craftsmanship meets contemporary style. Discover pieces designed to last.</p>
+        <a href="#products" class="btn btn-primary">Shop the Collection</a>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual">
+            <div class="about-image-wrap">
+              <div class="about-image" role="img" aria-label="LuxeWear brand aesthetic"></div>
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="section-label">Our Story</p>
+            <h2 id="about-heading" class="section-heading">Crafted for Those Who Appreciate the Finer Things</h2>
+            <p class="about-text">LuxeWear was born from a simple belief: fashion should feel as good as it looks. We source premium materials and partner with skilled artisans to create pieces that transcend seasons and trends.</p>
+            <p class="about-text">Every item in our collection is chosen for its durability, comfort, and understated sophistication—because true luxury is in the details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section section--alt" id="products" aria-labelledby="products-heading">
+      <div class="container">
+        <p class="section-label">Featured</p>
+        <h2 id="products-heading" class="section-heading">The Collection</h2>
+        <div class="products-grid">
+          <article class="product-card" itemscope itemtype="https://schema.org/Product">
+            <div class="product-image-wrap">
+              <div class="product-image product-image--1" role="img" aria-label="Classic Wool Blend Coat"></div>
+              <span class="product-badge">Bestseller</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name" itemprop="name">Classic Wool Blend Coat</h3>
+              <p class="product-desc">Tailored fit, premium wool blend. A wardrobe essential.</p>
+              <p class="product-price"><span itemprop="price" content="289.00">$289.00</span></p>
+              <a href="#contact" class="btn btn-secondary">Inquire</a>
+            </div>
+          </article>
+          <article class="product-card" itemscope itemtype="https://schema.org/Product">
+            <div class="product-image-wrap">
+              <div class="product-image product-image--2" role="img" aria-label="Silk Blend Midi Dress"></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name" itemprop="name">Silk Blend Midi Dress</h3>
+              <p class="product-desc">Elegant drape, versatile for day or evening.</p>
+              <p class="product-price"><span itemprop="price" content="198.00">$198.00</span></p>
+              <a href="#contact" class="btn btn-secondary">Inquire</a>
+            </div>
+          </article>
+          <article class="product-card" itemscope itemtype="https://schema.org/Product">
+            <div class="product-image-wrap">
+              <div class="product-image product-image--3" role="img" aria-label="Cashmere Crew Neck Sweater"></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name" itemprop="name">Cashmere Crew Neck</h3>
+              <p class="product-desc">100% Mongolian cashmere. Unmatched softness.</p>
+              <p class="product-price"><span itemprop="price" content="245.00">$245.00</span></p>
+              <a href="#contact" class="btn btn-secondary">Inquire</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <p class="section-label">Reviews</p>
+        <h2 id="testimonials-heading" class="section-heading">What Our Customers Say</h2>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">
+            <p class="testimonial-text">"The quality is exceptional. My LuxeWear coat has become my go-to piece—it looks and feels expensive without being flashy."</p>
+            <footer class="testimonial-author">— Sarah M.</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial-text">"Finally, a brand that gets it. Timeless cuts, beautiful fabrics, and customer service that actually cares."</p>
+            <footer class="testimonial-author">— James L.</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial-text">"Worth every penny. The cashmere sweater is the softest I've ever owned. I've already ordered a second."</p>
+            <footer class="testimonial-author">— Elena K.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section section--alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="section-label">Get in Touch</p>
+        <h2 id="contact-heading" class="section-heading">We'd Love to Hear From You</h2>
+        <p class="contact-intro">Have a question, need styling advice, or want to place an order? Reach out—we're here to help.</p>
+        <div class="contact-actions">
+          <a href="https://wa.me/1234567890" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+            <svg class="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Chat on WhatsApp
+          </a>
+          <a href="mailto:hello@luxewear.com" class="btn btn-outline" aria-label="Email us at hello@luxewear.com">Email Us</a>
+        </div>
+        <p class="contact-email"><strong>hello@luxewear.com</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#" class="footer-logo" aria-label="LuxeWear Home">LuxeWear</a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#products">Collection</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">Pinterest</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="year"></span> LuxeWear. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
